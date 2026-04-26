@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#FFF0E8" rx="12"/>
+  <!-- Ice cream scoops -->
+  <circle cx="100" cy="80" r="35" fill="#FFB3CC"/>
+  <circle cx="78" cy="90" r="28" fill="#FFDDD4"/>
+  <circle cx="122" cy="90" r="28" fill="#FF9FBB"/>
+  <!-- Cone body -->
+  <polygon points="100,200 62,108 138,108" fill="#FFB347"/>
+  <!-- Cone lines -->
+  <line x1="75" y1="120" x2="100" y2="195" stroke="#FF9F30" stroke-width="2" opacity="0.5"/>
+  <line x1="100" y1="110" x2="100" y2="195" stroke="#FF9F30" stroke-width="2" opacity="0.5"/>
+  <line x1="125" y1="120" x2="100" y2="195" stroke="#FF9F30" stroke-width="2" opacity="0.5"/>
+  <!-- Sprinkles -->
+  <rect x="85" y="62" width="8" height="3" fill="#FF6B6B" rx="2" transform="rotate(30 89 63)"/>
+  <rect x="105" y="55" width="8" height="3" fill="#74B9FF" rx="2" transform="rotate(-20 109 56)"/>
+  <rect x="95" y="50" width="8" height="3" fill="#55EFC4" rx="2" transform="rotate(10 99 51)"/>
+  <rect x="78" y="68" width="8" height="3" fill="#A29BFE" rx="2" transform="rotate(45 82 69)"/>
+  <rect x="112" y="65" width="8" height="3" fill="#FFEAA7" rx="2" transform="rotate(-30 116 66)"/>
+</svg>
